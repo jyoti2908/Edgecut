@@ -1,0 +1,528 @@
+.body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header*/
+
+header {
+    display: flex;
+    position: fixed;
+    background-color: black;
+    width: 100%;
+}
+
+.edge {
+    margin-left: 36px;
+    color: white;
+}
+
+.nav {
+    margin-left: 120px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    color: white;
+}
+
+li {
+    padding: 5px;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+
+.headerend {
+    display: flex;
+    color: white;
+    margin-left: 150px;
+    padding: 5px;
+    margin-top: 4px;
+}
+
+.login {
+    width: 20px;
+    height: 20px;
+    margin-left: 9px;
+    margin-top: 13px;
+}
+
+.search {
+    width: 20px;
+    height: 20px;
+    margin-left: 30px;
+    margin-top: 15px;
+}
+
+@media (min-width:321px) and (max-width:768px) {
+
+    .edge {
+        margin-left: 30px;
+        font-size: 17px;
+    }
+
+    .nav {
+        margin-left: -24px;
+    }
+
+    ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        font-size: 14px;
+        margin-top: 17px;
+    }
+
+    li {
+        padding: 1px;
+        margin-top: 9px;
+        margin-left: 10px;
+    }
+
+    .headerend {
+        display: flex;
+        margin-left: 19px;
+        padding: 5px;
+        margin-top: 7px;
+        font-size: 14px;
+    }
+}
+
+/* Firstdiv*/
+.firstdiv {
+    display: flex;
+    margin: 40px;
+    padding: 40px;
+    margin-top: -10px;
+    background-color: whitesmoke;
+}
+
+.needs {
+    font-size: 40px;
+}
+
+.lorel {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+}
+
+.firstleft {
+    margin-top: 20px;
+    margin-left: 20px;
+    text-align: left;
+}
+
+
+.couple {
+    margin-left: 50px;
+}
+
+.couple1 {
+    width: 600px;
+    height: 320px;
+}
+
+.contact1 {
+    padding: 12px 25px;
+    background-color: #f89646;
+    color: #ffffff;
+    border: 1px solid #f89646;
+    font-size: 15px;
+    width: 150px;
+
+}
+
+.about1 {
+    padding: 12px 25px;
+    background-color: #6bb7be;
+    color: #ffffff;
+    border: 1px solid #6bb7be;
+    font-size: 15px;
+    margin-left: 2px;
+    width: 150px;
+}
+
+/* Seconddiv*/
+.secondleft {
+    margin-top: -20px;
+    margin-left: 60px;
+}
+
+.portfolio {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: -20px;
+    margin-left: 70px;
+}
+
+.dollar {
+    color: #6bb7be;
+}
+
+.buy {
+    color: #6bb7be;
+    margin-left: 167px;
+}
+
+.port {
+    width: 220px;
+    height: 220px;
+    padding: 32px;
+    justify-content: space-around;
+}
+
+.backport {
+    background-color: #f7fafa;
+    width: 310px;
+    height: 370px;
+    padding: 20px;
+    border-radius: 5px;
+    margin-left: -10px;
+}
+
+.backport1 {
+    background-color: #f7fafa;
+    width: 310px;
+    height: 370px;
+    padding: 20px;
+    border-radius: 5px;
+    margin-left: 28px;
+}
+
+.backport2 {
+    background-color: #f7fafa;
+    width: 310px;
+    height: 370px;
+    padding: 20px;
+    border-radius: 5px;
+    margin-left: 28px;
+}
+
+.backport3 {
+    background-color: #f7fafa;
+    width: 310px;
+    height: 370px;
+    padding: 20px;
+    border-radius: 5px;
+    margin-left: -10px;
+    margin-top: 30px;
+}
+
+.backport4 {
+    background-color: #f7fafa;
+    width: 310px;
+    height: 370px;
+    padding: 20px;
+    border-radius: 5px;
+    margin-left: 28px;
+    margin-top: 30px
+}
+
+.backport5 {
+    background-color: #f7fafa;
+    width: 310px;
+    height: 370px;
+    padding: 20px;
+    border-radius: 5px;
+    margin-left: 28px;
+    margin-top: 30px
+}
+
+/* Thirddiv*/
+.thirddiv {
+    display: flex;
+    margin: 40px;
+    padding: 40px;
+    margin-top: -10px;
+    background-color: whitesmoke;
+}
+
+.couple2 {
+    width: 500px;
+    height: 280px;
+}
+
+/* fourthdiv*/
+.fourthdiv2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.latest {
+    text-align: center;
+}
+
+.blog1 {
+    margin-left: 20px;
+    box-shadow: 20px 20px 50px whitesmoke;
+    border: 4px solid whitesmoke;
+}
+
+.blog2 {
+    margin-left: 10px;
+    box-shadow: 20px 20px 50px whitesmoke;
+    border: 4px solid whitesmoke;
+}
+
+.blog3 {
+    margin-left: 10px;
+    box-shadow: 20px 20px 50px whitesmoke;
+    border: 4px solid whitesmoke;
+}
+
+.lat1 {
+    width: 370px;
+    height: 250px;
+}
+
+.butt1 {
+    padding: 12px 25px;
+    background-color: #6bb7be;
+    color: #ffffff;
+    border: 1px solid #6bb7be;
+    font-size: 15px;
+    margin-left: 15px;
+    width: 150px;
+}
+
+.butt2 {
+    padding: 12px 25px;
+    background-color: #6bb7be;
+    color: #ffffff;
+    border: 1px solid #6bb7be;
+    font-size: 15px;
+    margin-left: 15px;
+    width: 150px;
+}
+
+.butt3 {
+    padding: 12px 25px;
+    background-color: #6bb7be;
+    color: #ffffff;
+    border: 1px solid #6bb7be;
+    font-size: 15px;
+    margin-left: 15px;
+    width: 150px;
+}
+
+.heading1 {
+    margin-left: 15px;
+}
+
+.heading2 {
+    margin-left: 15px;
+}
+
+.heading3 {
+    margin-left: 15px;
+}
+
+.fourthlorel1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+.fourthlorel2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+.fourthlorel3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+/* fifthdiv*/
+
+.fifthdiv2 {
+    display: flex;
+    margin-left: 180px;
+    padding: 40px;
+    box-shadow: 20px 20px 100px whitesmoke;
+    border: 4px solid whitesmoke;
+    width: 800px;
+    height: 150px;
+}
+
+.picture {
+    border: 10px solid #6bb7be;
+    border-radius: 100px;
+    width: 170px;
+    height: 170px;
+    margin-top: -20px;
+}
+
+.myintro {
+    margin-left: 25px;
+}
+
+.apos {
+    font-size: 50px;
+    margin-left: 10px;
+}
+
+.patel {
+    font-size: 22px;
+    margin-top: -25px;
+    color: #6bb7be;
+}
+
+.patel2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    margin-top: -30px;
+    color: grey;
+}
+
+/* Sixthdiv*/
+.sixthdiv {
+    margin: 18px;
+    padding: 40px;
+    margin-top: 40px;
+    background-color: whitesmoke;
+}
+
+.formname {
+    width: 50%;
+    box-shadow: 30px 30px 80px whitesmoke;
+    margin-left: 10px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+}
+
+.formnumber {
+    width: 50%;
+    box-shadow: 30px 30px 80px whitesmoke;
+    margin-left: 10px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+}
+
+.formemail {
+    width: 50%;
+    box-shadow: 30px 30px 80px whitesmoke;
+    margin-left: 10px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+}
+
+.formmessage {
+    width: 50%;
+    box-shadow: 30px 30px 80px whitesmoke;
+    margin-left: 10px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+}
+
+.formbutton {
+    padding: 12px 25px;
+    background-color: #6bb7be;
+    color: #ffffff;
+    border: 1px solid #6bb7be;
+    font-size: 15px;
+    margin-left: 10px;
+    width: 130px;
+}
+
+.name {
+    border:none;
+        color: black;
+    margin-left: 3px;
+    font-size: 15px;
+}
+
+.name1 {
+    border:none;
+        color: black;
+    margin-left: 3px;
+    font-size: 15px;
+    width:;
+    height:70px;
+}
+/* Footerdiv*/
+.finalfooter {
+   
+    flex-direction: row;
+    margin: 18px;
+    padding: 40px;
+    margin-top: -19px;
+    background-color: #535252;
+}
+
+.finalfooter1 {
+    color:white;
+     display: flex;
+}
+
+.finalfooter2 {
+    color:white;
+     display: flex;
+     padding: 4px;
+}
+
+
+.finalfooter1:hover {
+    color: orange;
+}
+
+.call {
+   width: 24px;
+   height: 24px;
+}
+
+
+.demo {
+   width: 24px;
+   height: 24px;
+}
+.location {
+   width: 24px;
+   height: 24px;
+}
+
+.footercall {
+margin-left:160px ;
+text-align: center;
+padding: 23px;
+}
+
+.footercall:hover {
+    color: orange;
+}
+
+.footerdemo {
+margin-left:140px ;
+text-align: center;
+padding: 23px;
+}
+.footerdemo:hover {
+    color: orange;
+}
+
+.footerlocation {
+margin-left:140px;
+text-align: center;
+padding: 23px;
+}
+.footerlocation:hover {
+    color: orange;
+}
+
+.feeds {
+    margin-left:170px;
+}
+
+.newsletter {
+    margin-left:170px;
+}
